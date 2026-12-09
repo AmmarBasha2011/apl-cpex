@@ -1,20 +1,20 @@
 {
-  "name": "cpex",
-  "package": "cpex",
-  "version": "1.0.0",
-  "title": "مكتبة cpex — مكتبة cpex للغة APL للغة APL",
-  "description": "مكتبة cpex للغة APL. كلمات عربية للغة APL تلف حزمة cpex.",
-  "entry": "cpex_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "cpex"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "cpex"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-cpex"
+ "name": "cpex",
+ "package": "cpex",
+ "version": "1.0.0",
+ "title": "مكتبة cpex للغة APL",
+ "description": "مكتبة cpex للغة APL. كلمات عربية للغة APL تلف حزمة cpex.",
+ "entry": "cpex_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "cpex"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "cpex"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-cpex"
 }
