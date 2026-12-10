@@ -3,7 +3,7 @@
  "package": "cpex",
  "version": "1.0.0",
  "title": "مكتبة cpex للغة APL",
- "description": "مكتبة cpex للغة APL. كلمات عربية للغة APL تلف حزمة cpex.",
+ "description": "توسيع إضافات ContextForge بأسماء عربية: سجل الإضافات وإعدادات الكتالوج.",
  "entry": "cpex_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
